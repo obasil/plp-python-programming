@@ -9,4 +9,3 @@ my_list.pop() # Remove last element. By default, pop removes the last element of
 my_list.sort() # Sort the list in ascending order.
 
 print(my_list.index(30)) # Index returns the index of the first occurence of the value.
-
